@@ -4,4 +4,8 @@ SRI SAI NIKHIL KANTIPUDI(16292907)login,registration and unit test cases.
 
 The main objective of the project is to create a login and registration page where a user can register so that he can login with the registered details. The details stored in the local storage.
 
+![](https://github.com/SriSaiNikhilKantipudi/ionicTesting/blob/master/Screenshot%20(7).png)
+
+
+
 
